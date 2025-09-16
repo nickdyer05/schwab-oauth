@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Schwab OAuth Callback</title>
+</head>
+<body>
+  <h1>✅ Authorization Code</h1>
+  <p id="code">Loading...</p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get('code');
+    document.getElementById('code').textContent = code || 'No code found';
+    console.log("Authorization code:", code);
+  </script>
+</body>
+</html>
